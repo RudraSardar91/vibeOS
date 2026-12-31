@@ -1,9 +1,0 @@
-{
-  "appId": "com.vibeos.player",
-  "appName": "VibeOS",
-  "webDir": "www",
-  "bundledWebRuntime": false,
-  "android": {
-    "backgroundColor": "#050811"
-  }
-}
