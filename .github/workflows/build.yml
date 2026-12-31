@@ -32,7 +32,8 @@ jobs:
           if [ ! -d "android" ]; then
             npx cap add android
           fi
-          - name: Add Audio Permissions to AndroidManifest
+
+      - name: Add Audio Permissions to AndroidManifest
         run: |
           MANIFEST="android/app/src/main/AndroidManifest.xml"
           if ! grep -q "READ_MEDIA_AUDIO" "$MANIFEST"; then
